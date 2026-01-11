@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "163134672726",
+    "project_id": "food-ninja-app-495a3",
+    "storage_bucket": "food-ninja-app-495a3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:163134672726:android:21b0dd63942ef8f85290f7",
+        "android_client_info": {
+          "package_name": "com.example.food_ninja"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2kheKEYvwcCSydyOPevxZ0LQhLnvUaaE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
