@@ -1,4 +1,4 @@
-🍔 Food Ninja – Food Ordering App
+**🍔 Food Ninja – Food Ordering App**
 
 Food Ninja is a Flutter-based food ordering mobile application designed to provide a smooth and user-friendly ordering experience.
 
@@ -6,7 +6,7 @@ The app allows users to browse food items, explore detailed menus, add items to 
 
 This project helped me strengthen my Flutter development skills, including UI building, state management, navigation, and scalable app structure.
 
-🚀 Features
+**🚀 Features**
 
 Browse food items and categories
 
@@ -18,13 +18,13 @@ Clean and responsive UI
 
 Smooth user navigation
 
-🛠 Tech Stack
+**🛠 Tech Stack**
 
 Flutter
 
 Dart
 
-📌 Purpose
+**📌 Purpose**
 
 This project was built for learning and practice to understand how real-world food delivery applications are designed and developed using Flutter.
 <img width="1200" height="1200" alt="Developed by" src="https://github.com/user-attachments/assets/701a1798-b14d-4165-a0ba-590d60acdb26" />
